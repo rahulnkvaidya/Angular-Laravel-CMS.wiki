@@ -1,7 +1,7 @@
-Root folder
->> Angular
->> Laravel
-.htaccess
-index.html
-main.js
-style.css
+Root folder<br>
+1. Angular<br>
+2. Laravel<br>
+.htaccess<br>
+index.html<br>
+main.js<br>
+style.css<br>
